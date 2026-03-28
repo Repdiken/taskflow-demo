@@ -1,0 +1,59 @@
+/* =======================
+   RESET & BASE
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    background-color: #656565;
+    color: #222;
+}
+
+/* =======================
+   HEADER
+======================= */
+.topbar {
+    height: 64px;
+    background: #3a3a3a;
+    color: white;
+    padding: 0 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.top-nav a:hover {
+    color: #6a62d7;
+}
+
+.top-nav i {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* =======================
+   MAIN LAYOUT
+======================= */
+.layout {
+    display: grid;
+    grid-template-columns: 220px 1fr 260px;
+    height: calc(100vh - 64px);
+    position: relative;
+}

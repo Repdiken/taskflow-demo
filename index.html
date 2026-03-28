@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Flow</title>
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/home.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="topbar">
+        <h1>Task Flow</h1>
+
+        <nav class="top-nav">
+            <a href="#">Settings</a>
+            <a href="#">Log</a>
+            <i class="bx bx-user-circle"></i>
+        </nav>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebar left">
+            <ul>
+                <li><i class="bx bx-server"></i> Backend Team</li>
+                <li><i class="bx bx-desktop"></i> Frontend Team</li>
+                <li><i class="bx bx-brush"></i> Designers</li>
+            </ul>
+        </aside>
+
+        <main class="content">
+
+            <section class="task-panel">
+                <div class="task-header">
+                    <i class="bx bx-task"></i>
+                    Tasks
+                </div>
+            
+                <div class="task-list" id="taskList">
+                    <!-- Tasks will appear here -->
+                </div>
+            
+                <div class="task-input">
+                    <input
+                        type="text"
+                        id="taskTitle"
+                        placeholder="New task..."
+                    />
+                
+                    <select id="taskAssignee">
+                        <option value="Amir Ali">Amir Ali</option>
+                        <option value="Mike">Mike</option>
+                        <option value="Erfan">Erfan</option>
+                    </select>
+                
+                    <select id="taskStatus">
+                        <option value="WIP">WIP</option>
+                        <option value="Completed">Completed</option>
+                        <option value="Blocked">Blocked</option>
+                    </select>
+                
+                    <button id="addTaskBtn">
+                        <i class="bx bx-plus"></i>
+                    </button>
+                </div>
+            </section>
+
+        </main>
+
+        <aside class="sidebar right">
+            <div class="group">
+                <p><i class="bx bx-user"></i> Team Manager</p>
+                <ul>
+                    <li><i class="bx bx-user-circle"></i> Amir Ali</li>
+                </ul>
+            </div>
+
+            <div class="group">
+                <p><i class="bx bx-group"></i> Software Engineers</p>
+                <ul>
+                    <li><i class="bx bx-user-circle"></i> Amir Ali</li>
+                    <li><i class="bx bx-user-circle"></i> Mike</li>
+                    <li><i class="bx bx-user-circle"></i> Erfan</li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="chat-float">
+            <div class="chat-header">
+                <i class="bx bx-chat"></i>
+                Team Chat
+            </div>
+
+            <div class="chat-messages" id="chatMessages"></div>
+            <!-- Chat messages will appear here -->
+
+            <div class="chat-input">
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Type a message..."
+                    autocomplete="off"
+                />
+                <button id="sendBtn">
+                    <i class="bx bx-send"></i>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+<script src="js/home.js"></script>
+</body>
+</html>

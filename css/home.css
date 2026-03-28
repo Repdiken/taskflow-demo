@@ -1,0 +1,287 @@
+/* =======================
+   SIDEBARS
+======================= */
+.sidebar {
+    background: #2b2b2b;
+    color: white;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    background: #3a3a3a;
+}
+
+/* Right sidebar groups */
+.group {
+    margin-bottom: 24px;
+}
+
+.group p {
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* =======================
+   MAIN CONTENT
+======================= */
+.content {
+    padding: 24px;
+    overflow-y: auto;
+}
+
+/* =======================
+   FLOATING CHAT PANEL
+======================= */
+.chat-float {
+    position: absolute;
+    bottom: 16px;
+    right: 276px;
+
+    width: 300px;
+    height: 240px;
+
+    background: #1f1f1f;
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.chat-header {
+    height: 40px;
+    padding: 0 12px;
+    background: #2a2a2a;
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+/* Individual message */
+.message {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.message i {
+    font-size: 20px;
+    color: #aaa;
+}
+
+.message-content {
+    background: #2f2f2f;
+    padding: 6px 10px;
+    border-radius: 8px;
+    max-width: 85%;
+}
+
+.message-content span {
+    display: block;
+    font-size: 11px;
+    color: #8fd3c8;
+    margin-bottom: 2px;
+}
+
+.chat-input {
+    height: 44px;
+    display: flex;
+    border-top: 1px solid #333;
+    flex-shrink: 0;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 0 10px;
+
+    background: #262626;
+    border: none;
+    outline: none;
+
+    color: white;
+    font-size: 14px;
+    line-height: 44px;
+}
+
+.chat-input button {
+    width: 44px;
+    background: #6a62d7;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =======================
+   TASK PANEL
+======================= */
+.task-panel {
+    background: #333;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 720px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* important for header rounding */
+}
+
+.task-header {
+    height: 44px;
+    padding: 0 14px;
+    background: #6a62d7;
+    border-bottom: 1px solid #555;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: white;
+}
+
+.task-list {
+    flex: 1;
+    padding: 12px 8px;
+    overflow-y: auto;
+}
+
+/* Single task */
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    background: #f6f6f3;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Task components */
+.task-title {
+    font-weight: 600;
+    color: #333;
+    flex: 1 1 100%;
+    margin-bottom: 4px;
+}
+
+.task-assignee {
+    font-size: 12px;
+    color: #6a62d7;
+    margin-right: 8px;
+}
+
+/* Status dropdown */
+.task-status {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 6px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    transition: opacity 0.2s ease;
+}
+
+.task-status:hover {
+    opacity: 0.9;
+}
+
+.task-status:focus {
+    box-shadow: 0 0 0 2px rgba(106, 98, 215, 0.3);
+}
+
+.task-status.WIP { background: #f39c12; }
+.task-status.Completed { background: #27ae60; }
+.task-status.Blocked { background: #c0392b; }
+
+.task-delete {
+    font-size: 16px;
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    padding: 2px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.task-delete:hover {
+    color: #ff6b6b;
+}
+
+/* Task input row */
+.task-input {
+    height: 44px;
+    display: flex;
+    gap: 8px;
+    padding: 6px;
+    border-top: 1px solid #ddd;
+}
+
+.task-input input {
+    flex: 1;
+    height: 100%;
+    padding: 0 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.task-input select {
+    width: 120px;
+    height: 100%;
+    padding: 0 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.task-input button {
+    width: 44px;
+    border: none;
+    border-radius: 6px;
+    background: #6a62d7;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
